@@ -35,7 +35,7 @@ Source = "https://github.com/facebookresearch/large_concept_model"
 Tracker = "https://github.com/facebookresearch/large_concept_model/issues"
 
 [build-system]
-requires = ["flit_core >=3.2,<4", "setuptools < 74"]
+requires = ["flit_core >=3.2,<4", "setuptools<79"]
 build-backend = "flit_core.buildapi"
 
 [tool.flit.module]
